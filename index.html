@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Drawing App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <section class="tools-board">
+            <!-- Shapes Selection -->
+            <div class="row">
+                <label class="title">Shapes</label>
+                <ul class="options">
+                    <li class="option tool active" id="rectangle"><span>Rectangle</span></li>
+                    <li class="option tool" id="circle"><span>Circle</span></li>
+                    <li class="option tool" id="triangle"><span>Triangle</span></li>
+                    <li class="option">
+                        <input type="checkbox" id="fill-color">
+                        <label for="fill-color">Fill color</label>
+                    </li>
+                </ul>
+            </div>
+            <!-- Options (Brush, Eraser, Slider) -->
+            <div class="row">
+                <label class="title">Options</label>
+                <ul class="options">
+                    <li class="option tool" id="brush"><span>Brush</span></li>
+                    <li class="option tool" id="eraser"><span>Eraser</span></li>
+                    <li class="option">
+                        <input type="range" id="size-slider" min="1" max="30" value="5">
+                    </li>
+                </ul>
+            </div>
+            <!-- Colors -->
+            <div class="row colors">
+                <label class="title">Colors</label>
+                <input type="color" id="color-picker" value="#4A98F7">
+            </div>
+            <!-- Action Buttons -->
+            <div class="row buttons">
+                <button class="clear-canvas">Clear Canvas</button>
+                <button class="save-img">Save As Image</button>
+            </div>
+        </section>
+        <!-- Drawing Board -->
+        <section class="drawing-board">
+            <canvas></canvas>
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
